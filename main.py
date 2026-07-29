@@ -91,11 +91,11 @@ div.stButton > button{
 # DB
 def get_connection():
     return psycopg2.connect(
-        host="10.10.2.32",
+        host="YOUR_HOST",
         port=5432,
-        database="EasyProctoring_live_SAAS_V1",
-        user="balaji",
-        password="Balaji@123#"
+        database="YOUR_DATABASE",
+        user="YOUR_USERNAME",
+        password="YOUR_PASSWORD"
     )
 
 # SESSION
