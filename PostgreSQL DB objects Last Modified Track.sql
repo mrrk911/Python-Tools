@@ -87,14 +87,6 @@ CREATE EVENT TRIGGER ddl_audit_trigger
 ON ddl_command_end
 EXECUTE FUNCTION log_ddl_changes();
 
-
--- DROP TABLE public.ddl_audit_log;
--- DROP TABLE public.ddl_objects_last_modified;
--- DROP EVENT TRIGGER ddl_audit_trigger;
--- DROP FUNCTION log_ddl_changes() CASCADE;
-
--- SELECT evtname FROM pg_event_trigger;
-
 SELECT schema_name
 FROM information_schema.schemata
 WHERE schema_name NOT IN ('pg_catalog', 'information_schema')
